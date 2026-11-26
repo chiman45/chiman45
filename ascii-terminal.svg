@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410" role="img" aria-label="Animated terminal showing CHIMAN in ASCII art: AI Engineer, Full-Stack Developer, Systems Builder">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#7dcfff"/>
+    </linearGradient>
+    <clipPath id="t1"><rect x="40" y="60" height="22" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;120;120;0" keyTimes="0;0.025;0.083;0.97;1"/>
+    </rect></clipPath>
+    <clipPath id="t2"><rect x="40" y="232" height="22" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;180;180;0" keyTimes="0;0.217;0.283;0.97;1"/>
+    </rect></clipPath>
+    <clipPath id="t3"><rect x="40" y="310" height="22" width="0">
+      <animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;190;190;0" keyTimes="0;0.383;0.45;0.97;1"/>
+    </rect></clipPath>
+  </defs>
+
+  <style>
+    text { font-family: Consolas, Menlo, Monaco, "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace; }
+    .cmd { font-size: 14px; fill: #c0caf5; }
+    .out { font-size: 14px; fill: #9aa5ce; }
+    .art { font-size: 16px; fill: url(#ink); white-space: pre; }
+    .ok  { fill: #9ece6a; }
+    .dim { fill: #565f89; }
+  </style>
+
+  <!-- window -->
+  <rect x="10" y="6" width="820" height="398" rx="12" fill="#1a1b27" stroke="#2f334d"/>
+  <rect x="10" y="6" width="820" height="34" rx="12" fill="#16161e"/>
+  <rect x="10" y="28" width="820" height="12" fill="#16161e"/>
+  <circle cx="34" cy="23" r="6" fill="#f7768e"/>
+  <circle cx="54" cy="23" r="6" fill="#e0af68"/>
+  <circle cx="74" cy="23" r="6" fill="#9ece6a"/>
+  <text x="420" y="28" text-anchor="middle" font-size="13" class="dim">chiman@github: ~</text>
+
+  <!-- $ whoami -->
+  <text x="40" y="76" class="cmd" clip-path="url(#t1)"><tspan class="ok">$</tspan> whoami</text>
+
+  <!-- ASCII name, one row at a time -->
+  <g class="art" xml:space="preserve">
+    <text x="420" y="110" text-anchor="middle" opacity="0"> ██████╗██╗  ██╗██╗███╗   ███╗ █████╗ ███╗   ██╗<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1;0.97"/></text>
+    <text x="420" y="129" text-anchor="middle" opacity="0">██╔════╝██║  ██║██║████╗ ████║██╔══██╗████╗  ██║<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1125;0.97"/></text>
+    <text x="420" y="148" text-anchor="middle" opacity="0">██║     ███████║██║██╔████╔██║███████║██╔██╗ ██║<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.125;0.97"/></text>
+    <text x="420" y="167" text-anchor="middle" opacity="0">██║     ██╔══██║██║██║╚██╔╝██║██╔══██║██║╚██╗██║<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1375;0.97"/></text>
+    <text x="420" y="186" text-anchor="middle" opacity="0">╚██████╗██║  ██║██║██║ ╚═╝ ██║██║  ██║██║ ╚████║<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.15;0.97"/></text>
+    <text x="420" y="205" text-anchor="middle" opacity="0"> ╚═════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.1625;0.97"/></text>
+  </g>
+
+  <!-- $ cat about.txt -->
+  <text x="40" y="248" class="cmd" clip-path="url(#t2)"><tspan class="ok">$</tspan> cat about.txt</text>
+  <text x="40" y="270" class="out" opacity="0">&gt; AI Engineer | Full-Stack Developer | Systems Builder<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.3;0.97"/></text>
+  <text x="40" y="292" class="out" opacity="0">&gt; Building BotWeave: agentic AI, RAG and automation<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.325;0.97"/></text>
+
+  <!-- status command -->
+  <text x="40" y="326" class="cmd" clip-path="url(#t3)"><tspan class="ok">$</tspan> ./status --now</text>
+  <text x="40" y="348" class="out" opacity="0"><tspan class="ok">[####################]</tspan> 100% building, learning, shipping<animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.475;0.97"/></text>
+
+  <!-- final prompt with blinking cursor -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="12s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;0.517;0.97"/>
+    <text x="40" y="378" class="cmd"><tspan class="ok">$</tspan></text>
+    <rect x="57" y="365" width="9" height="16" fill="#c0caf5">
+      <animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" values="1;0" keyTimes="0;0.5"/>
+    </rect>
+  </g>
+</svg>
