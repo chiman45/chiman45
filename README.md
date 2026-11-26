@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:7aa2f7&height=220&section=header&text=Hey%2C%20I'm%20Chiman%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Systems%20Builder&descAlignY=58&descSize=18&animation=fadeIn" alt="Hey, I'm Chiman" />
+  <img src="./assets/ascii-terminal.svg" width="840" alt="Terminal animation: CHIMAN in ASCII art. AI Engineer, Full-Stack Developer, Systems Builder" />
 </p>
 
 <p align="center">
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/chiman45"><img src="https://img.shields.io/github/followers/chiman45?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b27&logo=github" alt="GitHub followers" /></a>
+  <a href="https://github.com/chiman-45"><img src="https://img.shields.io/github/followers/chiman-45?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b27&logo=github" alt="GitHub followers" /></a>
   <a href="https://www.linkedin.com/in/chiman-esda-45380b325/"><img src="https://img.shields.io/badge/LinkedIn-Connect-7aa2f7?style=for-the-badge&labelColor=1a1b27&logo=linkedin" alt="LinkedIn" /></a>
   <a href="mailto:chimanesda@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-7aa2f7?style=for-the-badge&labelColor=1a1b27&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=chiman45&style=for-the-badge&color=7aa2f7&label=Profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=chiman-45&style=for-the-badge&color=7aa2f7&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
@@ -134,16 +134,16 @@ class Chiman:
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chiman45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chiman45&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=chiman-45&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chiman-45&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiman45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chiman-45&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chiman45&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chiman-45&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
 
 ---
@@ -153,7 +153,7 @@ class Chiman:
 I'm always up for talking about AI, startups, engineering, open source, and new ideas.
 
 <p align="center">
-  <a href="https://github.com/chiman45"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://github.com/chiman-45"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/chiman-esda-45380b325/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
